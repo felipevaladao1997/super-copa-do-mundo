@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(#0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+}
+
+.app {
+  padding: 20px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  width: 220px;
+  background: rgba(0,0,0,0.7);
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.stat {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  background: #22c55e;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
